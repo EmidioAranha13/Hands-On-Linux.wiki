@@ -2,4 +2,5 @@
 
 Alcir
 10/09/24: Realizei a montagem do protótipo ESP32 integrando o LED e sensor LDR 
+
 11/09/24: Finalizei a implementação do firmware.
