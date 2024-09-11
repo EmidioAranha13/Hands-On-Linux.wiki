@@ -16,9 +16,9 @@ Conseguir que a mensagem "SmartLamp: Dispositivo conectado ...\n" apareca no dme
 
 R = Em ordem:
 
- - make -> Debugar o erro de compilação -> make
- - sudo insmod probe.ko -> Instalar o módulo 
- - sudo dmesg -> Verificar mensagem
+ - `make` -> Debugar o erro de compilação -> `make`
+ - `sudo insmod probe.ko` -> Instalar o módulo 
+ - `sudo dmesg` -> Verificar mensagem
 
 4) Descreva brevemente quais comandos de terminal foram necessários para encontrar os ids do smartlamp:
 
