@@ -1,0 +1,1 @@
+* Caso o esp32 não seja reconhecido na porta de entrada rodar o seguinte código: sudo modprobe cp210x
